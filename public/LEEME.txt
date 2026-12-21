@@ -1,0 +1,4 @@
+Pon aqui los archivos con estos nombres exactos:
+clip1.mp4   (clip de 15 s, parte 1)
+clip2.mp4   (clip de 15 s, parte 2)
+voz.mp3     (voz de Fish Audio)
