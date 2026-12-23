@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><title>Marco Aurelio, movimiento calmado</title>
+<style>html,body{margin:0;height:100%;background:#8f8f93}canvas{display:block;height:100vh;aspect-ratio:756/1344;margin:auto}</style>
+<canvas id="avatar"></canvas>
+<script type="module">
+import { createMeshAvatar } from '/packages/runtime/src/index.ts';
+import { movimiento } from './movimiento.js';
+const rig = await (await fetch('./rig.json', { cache: 'no-store' })).json();
+const avatar = await createMeshAvatar(document.getElementById('avatar'), { rig, assetsBase: './built/', manual: true });
+avatar.setAutoIdle(false); avatar.setAutoMotion(false);
+let t = 0;
+window.avanzar = () => { avatar.setParameters(movimiento(t)); avatar.advance(1 / 60, 60); t += 1 / 60; return t; };
+avanzar(); window.listo = true;
+if (!new URLSearchParams(location.search).has('manual')) {
+  let antes = performance.now(), resto = 0;
+  requestAnimationFrame(function paso(ahora) {
+    resto = Math.min(0.1, resto + (ahora - antes) / 1000); antes = ahora;
+    while (resto >= 1 / 60) { avanzar(); resto -= 1 / 60; }
+    requestAnimationFrame(paso);
+  });
+}
+</script></html>
