@@ -1,0 +1,95 @@
+{
+ "texto": "Cuidas tu dinero, pero regalas tus horas. Yo aprendí tarde que lo único realmente nuestro... es el tiempo.",
+ "palabras": [
+  {
+   "texto": "Cuidas",
+   "inicio": 0.08,
+   "fin": 0.48
+  },
+  {
+   "texto": "tu",
+   "inicio": 0.48,
+   "fin": 0.64
+  },
+  {
+   "texto": "dinero",
+   "inicio": 0.64,
+   "fin": 1.12
+  },
+  {
+   "texto": "pero",
+   "inicio": 1.36,
+   "fin": 1.6
+  },
+  {
+   "texto": "regalas",
+   "inicio": 1.6,
+   "fin": 2.08
+  },
+  {
+   "texto": "tus",
+   "inicio": 2.08,
+   "fin": 2.32
+  },
+  {
+   "texto": "horas",
+   "inicio": 2.32,
+   "fin": 2.8
+  },
+  {
+   "texto": "Yo",
+   "inicio": 3.52,
+   "fin": 3.68
+  },
+  {
+   "texto": "aprendí",
+   "inicio": 3.68,
+   "fin": 4.16
+  },
+  {
+   "texto": "tarde",
+   "inicio": 4.16,
+   "fin": 4.56
+  },
+  {
+   "texto": "que",
+   "inicio": 4.56,
+   "fin": 4.72
+  },
+  {
+   "texto": "lo",
+   "inicio": 4.72,
+   "fin": 4.88
+  },
+  {
+   "texto": "único",
+   "inicio": 4.88,
+   "fin": 5.28
+  },
+  {
+   "texto": "realmente",
+   "inicio": 5.28,
+   "fin": 6.0
+  },
+  {
+   "texto": "nuestro",
+   "inicio": 6.0,
+   "fin": 6.56
+  },
+  {
+   "texto": "es",
+   "inicio": 6.88,
+   "fin": 7.12
+  },
+  {
+   "texto": "el",
+   "inicio": 7.12,
+   "fin": 7.28
+  },
+  {
+   "texto": "tiempo",
+   "inicio": 7.28,
+   "fin": 7.84
+  }
+ ]
+}

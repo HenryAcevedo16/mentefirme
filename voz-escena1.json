@@ -1,0 +1,125 @@
+{
+ "texto": "¿Cuántas veces al día te enojas por algo que no controlas? Yo goberné un imperio... y aun así, solo pude gobernarme a mí mismo.",
+ "palabras": [
+  {
+   "texto": "Cuántas",
+   "inicio": 0.08,
+   "fin": 0.48
+  },
+  {
+   "texto": "veces",
+   "inicio": 0.48,
+   "fin": 0.8
+  },
+  {
+   "texto": "al",
+   "inicio": 0.8,
+   "fin": 0.96
+  },
+  {
+   "texto": "día",
+   "inicio": 0.96,
+   "fin": 1.28
+  },
+  {
+   "texto": "te",
+   "inicio": 1.28,
+   "fin": 1.44
+  },
+  {
+   "texto": "enojas",
+   "inicio": 1.44,
+   "fin": 1.84
+  },
+  {
+   "texto": "por",
+   "inicio": 1.84,
+   "fin": 2.08
+  },
+  {
+   "texto": "algo",
+   "inicio": 2.08,
+   "fin": 2.32
+  },
+  {
+   "texto": "que",
+   "inicio": 2.32,
+   "fin": 2.48
+  },
+  {
+   "texto": "no",
+   "inicio": 2.48,
+   "fin": 2.72
+  },
+  {
+   "texto": "controlas",
+   "inicio": 2.72,
+   "fin": 3.44
+  },
+  {
+   "texto": "Yo",
+   "inicio": 4.24,
+   "fin": 4.48
+  },
+  {
+   "texto": "goberné",
+   "inicio": 4.48,
+   "fin": 4.88
+  },
+  {
+   "texto": "un",
+   "inicio": 4.88,
+   "fin": 5.04
+  },
+  {
+   "texto": "imperio",
+   "inicio": 5.04,
+   "fin": 5.76
+  },
+  {
+   "texto": "y",
+   "inicio": 6.16,
+   "fin": 6.24
+  },
+  {
+   "texto": "aun",
+   "inicio": 6.24,
+   "fin": 6.4
+  },
+  {
+   "texto": "así",
+   "inicio": 6.4,
+   "fin": 6.8
+  },
+  {
+   "texto": "solo",
+   "inicio": 7.12,
+   "fin": 7.52
+  },
+  {
+   "texto": "pude",
+   "inicio": 7.52,
+   "fin": 7.76
+  },
+  {
+   "texto": "gobernarme",
+   "inicio": 7.76,
+   "fin": 8.4
+  },
+  {
+   "texto": "a",
+   "inicio": 8.4,
+   "fin": 8.48
+  },
+  {
+   "texto": "mí",
+   "inicio": 8.48,
+   "fin": 8.64
+  },
+  {
+   "texto": "mismo",
+   "inicio": 8.64,
+   "fin": 9.2
+  }
+ ]
+}

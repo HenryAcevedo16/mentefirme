@@ -1,0 +1,3 @@
+voz-1  60a33602dacc4d899cb671b024e66d8c  Sabio expandido
+voz-2  95d51375589947cdbfd7a3eb6dd6ba5b  anciano
+voz-3  0324df2a5741462db69ceda5a6a7cce1  Anciano

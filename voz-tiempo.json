@@ -1,0 +1,645 @@
+{
+ "texto": "No regalas tu dinero, pero sí tus horas. Si alguien te pide dinero, lo piensas dos veces. Si el teléfono te pide una hora, se la das sin mirar. Yo veía lo mismo en Roma: la gente defendía sus tierras hasta el último metro y dejaba que cualquiera le robara la vida. Y dices que ya habrá tiempo para visitar a mamá o llamar a ese hermano. Das por seguro un mañana que nadie te ha prometido, mientras las personas que quieres envejecen delante de ti. El dinero puede volver. Una tarde con alguien que ya no está... no vuelve. Por eso escribí: nada es nuestro; solo el tiempo es nuestro. Tal vez lo más valioso que puedes dar hoy... es mirar a alguien sin ver el teléfono.",
+ "palabras": [
+  {
+   "texto": "No",
+   "inicio": 0.08,
+   "fin": 0.32
+  },
+  {
+   "texto": "regalas",
+   "inicio": 0.32,
+   "fin": 0.8
+  },
+  {
+   "texto": "tu",
+   "inicio": 0.8,
+   "fin": 0.88
+  },
+  {
+   "texto": "dinero",
+   "inicio": 0.88,
+   "fin": 1.44
+  },
+  {
+   "texto": "pero",
+   "inicio": 1.68,
+   "fin": 1.84
+  },
+  {
+   "texto": "sí",
+   "inicio": 1.84,
+   "fin": 2.08
+  },
+  {
+   "texto": "tus",
+   "inicio": 2.08,
+   "fin": 2.4
+  },
+  {
+   "texto": "horas",
+   "inicio": 2.4,
+   "fin": 2.88
+  },
+  {
+   "texto": "Si",
+   "inicio": 3.44,
+   "fin": 3.68
+  },
+  {
+   "texto": "alguien",
+   "inicio": 3.68,
+   "fin": 3.92
+  },
+  {
+   "texto": "te",
+   "inicio": 3.92,
+   "fin": 4.08
+  },
+  {
+   "texto": "pide",
+   "inicio": 4.08,
+   "fin": 4.4
+  },
+  {
+   "texto": "dinero",
+   "inicio": 4.4,
+   "fin": 4.96
+  },
+  {
+   "texto": "lo",
+   "inicio": 5.04,
+   "fin": 5.2
+  },
+  {
+   "texto": "piensas",
+   "inicio": 5.2,
+   "fin": 5.76
+  },
+  {
+   "texto": "dos",
+   "inicio": 5.76,
+   "fin": 6.0
+  },
+  {
+   "texto": "veces",
+   "inicio": 6.0,
+   "fin": 6.56
+  },
+  {
+   "texto": "Si",
+   "inicio": 6.96,
+   "fin": 7.12
+  },
+  {
+   "texto": "el",
+   "inicio": 7.12,
+   "fin": 7.2
+  },
+  {
+   "texto": "teléfono",
+   "inicio": 7.2,
+   "fin": 7.76
+  },
+  {
+   "texto": "te",
+   "inicio": 7.76,
+   "fin": 7.84
+  },
+  {
+   "texto": "pide",
+   "inicio": 7.84,
+   "fin": 8.16
+  },
+  {
+   "texto": "una",
+   "inicio": 8.16,
+   "fin": 8.48
+  },
+  {
+   "texto": "hora",
+   "inicio": 8.48,
+   "fin": 8.8
+  },
+  {
+   "texto": "se",
+   "inicio": 8.88,
+   "fin": 9.12
+  },
+  {
+   "texto": "la",
+   "inicio": 9.12,
+   "fin": 9.28
+  },
+  {
+   "texto": "das",
+   "inicio": 9.28,
+   "fin": 9.44
+  },
+  {
+   "texto": "sin",
+   "inicio": 9.44,
+   "fin": 9.76
+  },
+  {
+   "texto": "mirar",
+   "inicio": 9.76,
+   "fin": 10.16
+  },
+  {
+   "texto": "Yo",
+   "inicio": 10.72,
+   "fin": 10.96
+  },
+  {
+   "texto": "veía",
+   "inicio": 10.96,
+   "fin": 11.28
+  },
+  {
+   "texto": "lo",
+   "inicio": 11.28,
+   "fin": 11.36
+  },
+  {
+   "texto": "mismo",
+   "inicio": 11.36,
+   "fin": 11.76
+  },
+  {
+   "texto": "en",
+   "inicio": 11.76,
+   "fin": 11.84
+  },
+  {
+   "texto": "Roma",
+   "inicio": 11.84,
+   "fin": 12.32
+  },
+  {
+   "texto": "la",
+   "inicio": 12.72,
+   "fin": 12.88
+  },
+  {
+   "texto": "gente",
+   "inicio": 12.88,
+   "fin": 13.2
+  },
+  {
+   "texto": "defendía",
+   "inicio": 13.2,
+   "fin": 13.76
+  },
+  {
+   "texto": "sus",
+   "inicio": 13.76,
+   "fin": 14.0
+  },
+  {
+   "texto": "tierras",
+   "inicio": 14.0,
+   "fin": 14.48
+  },
+  {
+   "texto": "hasta",
+   "inicio": 14.48,
+   "fin": 14.8
+  },
+  {
+   "texto": "el",
+   "inicio": 14.8,
+   "fin": 14.88
+  },
+  {
+   "texto": "último",
+   "inicio": 14.88,
+   "fin": 15.36
+  },
+  {
+   "texto": "metro",
+   "inicio": 15.36,
+   "fin": 15.84
+  },
+  {
+   "texto": "y",
+   "inicio": 16.08,
+   "fin": 16.24
+  },
+  {
+   "texto": "dejaba",
+   "inicio": 16.24,
+   "fin": 16.64
+  },
+  {
+   "texto": "que",
+   "inicio": 16.64,
+   "fin": 16.8
+  },
+  {
+   "texto": "cualquiera",
+   "inicio": 16.8,
+   "fin": 17.44
+  },
+  {
+   "texto": "le",
+   "inicio": 17.44,
+   "fin": 17.6
+  },
+  {
+   "texto": "robara",
+   "inicio": 17.6,
+   "fin": 18.0
+  },
+  {
+   "texto": "la",
+   "inicio": 18.0,
+   "fin": 18.16
+  },
+  {
+   "texto": "vida",
+   "inicio": 18.16,
+   "fin": 18.56
+  },
+  {
+   "texto": "Y",
+   "inicio": 19.12,
+   "fin": 19.28
+  },
+  {
+   "texto": "dices",
+   "inicio": 19.28,
+   "fin": 19.68
+  },
+  {
+   "texto": "que",
+   "inicio": 19.68,
+   "fin": 19.84
+  },
+  {
+   "texto": "ya",
+   "inicio": 19.84,
+   "fin": 20.0
+  },
+  {
+   "texto": "habrá",
+   "inicio": 20.0,
+   "fin": 20.32
+  },
+  {
+   "texto": "tiempo",
+   "inicio": 20.32,
+   "fin": 20.72
+  },
+  {
+   "texto": "para",
+   "inicio": 20.72,
+   "fin": 20.96
+  },
+  {
+   "texto": "visitar",
+   "inicio": 20.96,
+   "fin": 21.36
+  },
+  {
+   "texto": "a",
+   "inicio": 21.36,
+   "fin": 21.44
+  },
+  {
+   "texto": "mamá",
+   "inicio": 21.44,
+   "fin": 22.0
+  },
+  {
+   "texto": "o",
+   "inicio": 22.08,
+   "fin": 22.24
+  },
+  {
+   "texto": "llamar",
+   "inicio": 22.24,
+   "fin": 22.56
+  },
+  {
+   "texto": "a",
+   "inicio": 22.56,
+   "fin": 22.72
+  },
+  {
+   "texto": "ese",
+   "inicio": 22.72,
+   "fin": 22.96
+  },
+  {
+   "texto": "hermano",
+   "inicio": 22.96,
+   "fin": 23.52
+  },
+  {
+   "texto": "Das",
+   "inicio": 23.764,
+   "fin": 24.004
+  },
+  {
+   "texto": "por",
+   "inicio": 24.004,
+   "fin": 24.244
+  },
+  {
+   "texto": "seguro",
+   "inicio": 24.244,
+   "fin": 24.644
+  },
+  {
+   "texto": "un",
+   "inicio": 24.644,
+   "fin": 24.804
+  },
+  {
+   "texto": "mañana",
+   "inicio": 24.804,
+   "fin": 25.284
+  },
+  {
+   "texto": "que",
+   "inicio": 25.284,
+   "fin": 25.444
+  },
+  {
+   "texto": "nadie",
+   "inicio": 25.444,
+   "fin": 25.924
+  },
+  {
+   "texto": "te",
+   "inicio": 25.924,
+   "fin": 26.084
+  },
+  {
+   "texto": "ha",
+   "inicio": 26.084,
+   "fin": 26.164
+  },
+  {
+   "texto": "prometido",
+   "inicio": 26.244,
+   "fin": 26.884
+  },
+  {
+   "texto": "mientras",
+   "inicio": 27.444,
+   "fin": 27.844
+  },
+  {
+   "texto": "las",
+   "inicio": 27.844,
+   "fin": 28.004
+  },
+  {
+   "texto": "personas",
+   "inicio": 28.004,
+   "fin": 28.484
+  },
+  {
+   "texto": "que",
+   "inicio": 28.484,
+   "fin": 28.644
+  },
+  {
+   "texto": "quieres",
+   "inicio": 28.644,
+   "fin": 29.124
+  },
+  {
+   "texto": "envejecen",
+   "inicio": 29.124,
+   "fin": 29.764
+  },
+  {
+   "texto": "delante",
+   "inicio": 29.764,
+   "fin": 30.244
+  },
+  {
+   "texto": "de",
+   "inicio": 30.244,
+   "fin": 30.404
+  },
+  {
+   "texto": "ti",
+   "inicio": 30.404,
+   "fin": 30.644
+  },
+  {
+   "texto": "El",
+   "inicio": 31.364,
+   "fin": 31.524
+  },
+  {
+   "texto": "dinero",
+   "inicio": 31.524,
+   "fin": 31.924
+  },
+  {
+   "texto": "puede",
+   "inicio": 31.924,
+   "fin": 32.164
+  },
+  {
+   "texto": "volver",
+   "inicio": 32.164,
+   "fin": 32.724
+  },
+  {
+   "texto": "Una",
+   "inicio": 33.284,
+   "fin": 33.524
+  },
+  {
+   "texto": "tarde",
+   "inicio": 33.524,
+   "fin": 33.844
+  },
+  {
+   "texto": "con",
+   "inicio": 33.844,
+   "fin": 34.084
+  },
+  {
+   "texto": "alguien",
+   "inicio": 34.084,
+   "fin": 34.484
+  },
+  {
+   "texto": "que",
+   "inicio": 34.484,
+   "fin": 34.644
+  },
+  {
+   "texto": "ya",
+   "inicio": 34.644,
+   "fin": 34.804
+  },
+  {
+   "texto": "no",
+   "inicio": 34.804,
+   "fin": 34.884
+  },
+  {
+   "texto": "está",
+   "inicio": 34.884,
+   "fin": 35.364
+  },
+  {
+   "texto": "no",
+   "inicio": 35.764,
+   "fin": 36.004
+  },
+  {
+   "texto": "vuelve",
+   "inicio": 36.004,
+   "fin": 36.484
+  },
+  {
+   "texto": "Por",
+   "inicio": 37.204,
+   "fin": 37.364
+  },
+  {
+   "texto": "eso",
+   "inicio": 37.364,
+   "fin": 37.604
+  },
+  {
+   "texto": "escribí",
+   "inicio": 37.604,
+   "fin": 38.164
+  },
+  {
+   "texto": "nada",
+   "inicio": 38.564,
+   "fin": 39.044
+  },
+  {
+   "texto": "es",
+   "inicio": 39.124,
+   "fin": 39.204
+  },
+  {
+   "texto": "nuestro",
+   "inicio": 39.204,
+   "fin": 39.764
+  },
+  {
+   "texto": "solo",
+   "inicio": 40.084,
+   "fin": 40.484
+  },
+  {
+   "texto": "el",
+   "inicio": 40.484,
+   "fin": 40.644
+  },
+  {
+   "texto": "tiempo",
+   "inicio": 40.644,
+   "fin": 41.124
+  },
+  {
+   "texto": "es",
+   "inicio": 41.124,
+   "fin": 41.284
+  },
+  {
+   "texto": "nuestro",
+   "inicio": 41.284,
+   "fin": 41.764
+  },
+  {
+   "texto": "Tal",
+   "inicio": 42.404,
+   "fin": 42.644
+  },
+  {
+   "texto": "vez",
+   "inicio": 42.644,
+   "fin": 42.804
+  },
+  {
+   "texto": "lo",
+   "inicio": 42.804,
+   "fin": 42.964
+  },
+  {
+   "texto": "más",
+   "inicio": 42.964,
+   "fin": 43.284
+  },
+  {
+   "texto": "valioso",
+   "inicio": 43.284,
+   "fin": 43.844
+  },
+  {
+   "texto": "que",
+   "inicio": 43.844,
+   "fin": 43.924
+  },
+  {
+   "texto": "puedes",
+   "inicio": 43.924,
+   "fin": 44.324
+  },
+  {
+   "texto": "dar",
+   "inicio": 44.324,
+   "fin": 44.484
+  },
+  {
+   "texto": "hoy",
+   "inicio": 44.484,
+   "fin": 44.804
+  },
+  {
+   "texto": "es",
+   "inicio": 45.204,
+   "fin": 45.444
+  },
+  {
+   "texto": "mirar",
+   "inicio": 45.444,
+   "fin": 45.764
+  },
+  {
+   "texto": "a",
+   "inicio": 45.764,
+   "fin": 45.924
+  },
+  {
+   "texto": "alguien",
+   "inicio": 45.924,
+   "fin": 46.324
+  },
+  {
+   "texto": "sin",
+   "inicio": 46.324,
+   "fin": 46.644
+  },
+  {
+   "texto": "ver",
+   "inicio": 46.644,
+   "fin": 46.804
+  },
+  {
+   "texto": "el",
+   "inicio": 46.804,
+   "fin": 46.964
+  },
+  {
+   "texto": "teléfono",
+   "inicio": 46.964,
+   "fin": 47.604
+  }
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "texto": "¿Puedes decirme ahora tres virtudes de los tuyos? Yo practicaba este ejercicio. Sabes de memoria todos sus defectos. Pero si te pido tres de sus virtudes, quizá tengas que pensarlo. Lo que miras todos los días crece. Y lo que nunca agradeces... un día deja de estar. Por eso me repetía: cuando quieras alegrarte, piensa en las virtudes de quienes viven contigo. Tal vez hoy no necesitan otro regalo... sino escuchar de ti qué admiras de ellos.",
+ "palabras": [
+  {
+   "texto": "Puedes",
+   "inicio": 0.08,
+   "fin": 0.4
+  },
+  {
+   "texto": "decirme",
+   "inicio": 0.4,
+   "fin": 0.88
+  },
+  {
+   "texto": "ahora",
+   "inicio": 0.88,
+   "fin": 1.28
+  },
+  {
+   "texto": "tres",
+   "inicio": 1.28,
+   "fin": 1.6
+  },
+  {
+   "texto": "virtudes",
+   "inicio": 1.6,
+   "fin": 2.16
+  },
+  {
+   "texto": "de",
+   "inicio": 2.16,
+   "fin": 2.24
+  },
+  {
+   "texto": "los",
+   "inicio": 2.24,
+   "fin": 2.48
+  },
+  {
+   "texto": "tuyos",
+   "inicio": 2.48,
+   "fin": 2.96
+  },
+  {
+   "texto": "Yo",
+   "inicio": 3.68,
+   "fin": 3.92
+  },
+  {
+   "texto": "practicaba",
+   "inicio": 3.92,
+   "fin": 4.56
+  },
+  {
+   "texto": "este",
+   "inicio": 4.56,
+   "fin": 4.8
+  },
+  {
+   "texto": "ejercicio",
+   "inicio": 4.8,
+   "fin": 5.52
+  },
+  {
+   "texto": "Sabes",
+   "inicio": 6.0,
+   "fin": 6.4
+  },
+  {
+   "texto": "de",
+   "inicio": 6.4,
+   "fin": 6.4
+  },
+  {
+   "texto": "memoria",
+   "inicio": 6.4,
+   "fin": 6.96
+  },
+  {
+   "texto": "todos",
+   "inicio": 6.96,
+   "fin": 7.36
+  },
+  {
+   "texto": "sus",
+   "inicio": 7.36,
+   "fin": 7.6
+  },
+  {
+   "texto": "defectos",
+   "inicio": 7.6,
+   "fin": 8.24
+  },
+  {
+   "texto": "Pero",
+   "inicio": 8.88,
+   "fin": 9.04
+  },
+  {
+   "texto": "si",
+   "inicio": 9.04,
+   "fin": 9.2
+  },
+  {
+   "texto": "te",
+   "inicio": 9.2,
+   "fin": 9.28
+  },
+  {
+   "texto": "pido",
+   "inicio": 9.28,
+   "fin": 9.6
+  },
+  {
+   "texto": "tres",
+   "inicio": 9.6,
+   "fin": 10.0
+  },
+  {
+   "texto": "de",
+   "inicio": 10.0,
+   "fin": 10.08
+  },
+  {
+   "texto": "sus",
+   "inicio": 10.08,
+   "fin": 10.32
+  },
+  {
+   "texto": "virtudes",
+   "inicio": 10.32,
+   "fin": 10.96
+  },
+  {
+   "texto": "quizá",
+   "inicio": 11.28,
+   "fin": 11.6
+  },
+  {
+   "texto": "tengas",
+   "inicio": 11.6,
+   "fin": 12.0
+  },
+  {
+   "texto": "que",
+   "inicio": 12.0,
+   "fin": 12.16
+  },
+  {
+   "texto": "pensarlo",
+   "inicio": 12.16,
+   "fin": 12.8
+  },
+  {
+   "texto": "Lo",
+   "inicio": 13.52,
+   "fin": 13.68
+  },
+  {
+   "texto": "que",
+   "inicio": 13.68,
+   "fin": 13.76
+  },
+  {
+   "texto": "miras",
+   "inicio": 13.76,
+   "fin": 14.16
+  },
+  {
+   "texto": "todos",
+   "inicio": 14.16,
+   "fin": 14.56
+  },
+  {
+   "texto": "los",
+   "inicio": 14.56,
+   "fin": 14.72
+  },
+  {
+   "texto": "días",
+   "inicio": 14.72,
+   "fin": 15.12
+  },
+  {
+   "texto": "crece",
+   "inicio": 15.12,
+   "fin": 15.68
+  },
+  {
+   "texto": "Y",
+   "inicio": 16.16,
+   "fin": 16.24
+  },
+  {
+   "texto": "lo",
+   "inicio": 16.24,
+   "fin": 16.4
+  },
+  {
+   "texto": "que",
+   "inicio": 16.4,
+   "fin": 16.48
+  },
+  {
+   "texto": "nunca",
+   "inicio": 16.48,
+   "fin": 16.96
+  },
+  {
+   "texto": "agradeces",
+   "inicio": 16.96,
+   "fin": 17.68
+  },
+  {
+   "texto": "un",
+   "inicio": 18.08,
+   "fin": 18.24
+  },
+  {
+   "texto": "día",
+   "inicio": 18.24,
+   "fin": 18.56
+  },
+  {
+   "texto": "deja",
+   "inicio": 18.56,
+   "fin": 18.96
+  },
+  {
+   "texto": "de",
+   "inicio": 18.96,
+   "fin": 19.04
+  },
+  {
+   "texto": "estar",
+   "inicio": 19.04,
+   "fin": 19.52
+  },
+  {
+   "texto": "Por",
+   "inicio": 20.24,
+   "fin": 20.4
+  },
+  {
+   "texto": "eso",
+   "inicio": 20.4,
+   "fin": 20.64
+  },
+  {
+   "texto": "me",
+   "inicio": 20.64,
+   "fin": 20.72
+  },
+  {
+   "texto": "repetía",
+   "inicio": 20.72,
+   "fin": 21.44
+  },
+  {
+   "texto": "cuando",
+   "inicio": 22.0,
+   "fin": 22.32
+  },
+  {
+   "texto": "quieras",
+   "inicio": 22.32,
+   "fin": 22.72
+  },
+  {
+   "texto": "alegrarte",
+   "inicio": 22.72,
+   "fin": 23.44
+  },
+  {
+   "texto": "piensa",
+   "inicio": 23.76,
+   "fin": 24.16
+  },
+  {
+   "texto": "en",
+   "inicio": 24.16,
+   "fin": 24.32
+  },
+  {
+   "texto": "las",
+   "inicio": 24.32,
+   "fin": 24.48
+  },
+  {
+   "texto": "virtudes",
+   "inicio": 24.48,
+   "fin": 25.04
+  },
+  {
+   "texto": "de",
+   "inicio": 25.04,
+   "fin": 25.2
+  },
+  {
+   "texto": "quienes",
+   "inicio": 25.2,
+   "fin": 25.52
+  },
+  {
+   "texto": "viven",
+   "inicio": 25.52,
+   "fin": 25.92
+  },
+  {
+   "texto": "contigo",
+   "inicio": 25.92,
+   "fin": 26.56
+  },
+  {
+   "texto": "Tal",
+   "inicio": 27.28,
+   "fin": 27.44
+  },
+  {
+   "texto": "vez",
+   "inicio": 27.44,
+   "fin": 27.68
+  },
+  {
+   "texto": "hoy",
+   "inicio": 27.68,
+   "fin": 27.84
+  },
+  {
+   "texto": "no",
+   "inicio": 27.84,
+   "fin": 28.0
+  },
+  {
+   "texto": "necesitan",
+   "inicio": 28.0,
+   "fin": 28.64
+  },
+  {
+   "texto": "otro",
+   "inicio": 28.64,
+   "fin": 28.88
+  },
+  {
+   "texto": "regalo",
+   "inicio": 28.88,
+   "fin": 29.44
+  },
+  {
+   "texto": "sino",
+   "inicio": 29.76,
+   "fin": 30.08
+  },
+  {
+   "texto": "escuchar",
+   "inicio": 30.08,
+   "fin": 30.56
+  },
+  {
+   "texto": "de",
+   "inicio": 30.56,
+   "fin": 30.72
+  },
+  {
+   "texto": "ti",
+   "inicio": 30.72,
+   "fin": 31.04
+  },
+  {
+   "texto": "qué",
+   "inicio": 31.04,
+   "fin": 31.28
+  },
+  {
+   "texto": "admiras",
+   "inicio": 31.28,
+   "fin": 31.84
+  },
+  {
+   "texto": "de",
+   "inicio": 31.84,
+   "fin": 32.0
+  },
+  {
+   "texto": "ellos",
+   "inicio": 32.0,
+   "fin": 32.48
+  }
+ ]
+}

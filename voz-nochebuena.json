@@ -1,0 +1,645 @@
+{
+ "texto": "Que un familiar no te arruine la cena. Te doy mi regla. Cada mañana me hacía esta misma advertencia: hoy me voy a cruzar con un entrometido, con un ingrato, con alguien soberbio. No lo decía para amargarme. Lo decía para que no me tomaran por sorpresa. Tú ya sabes quién te va a preguntar por tu sueldo, por tu pareja o por tu peso. Decide antes cómo responder: una frase corta, una sonrisa amable... y a otra cosa. Lo que arruina la cena no es su pregunta. Es que esperabas que fuera otra persona. Por eso me repetía: hoy encontraré ingratos y soberbios, pero ninguno puede volverme como él. Tal vez no puedes cambiar quién se sienta a la mesa... pero sí quién eres tú en ella.",
+ "palabras": [
+  {
+   "texto": "Que",
+   "inicio": 0.08,
+   "fin": 0.24
+  },
+  {
+   "texto": "un",
+   "inicio": 0.24,
+   "fin": 0.4
+  },
+  {
+   "texto": "familiar",
+   "inicio": 0.4,
+   "fin": 0.96
+  },
+  {
+   "texto": "no",
+   "inicio": 0.96,
+   "fin": 1.12
+  },
+  {
+   "texto": "te",
+   "inicio": 1.12,
+   "fin": 1.28
+  },
+  {
+   "texto": "arruine",
+   "inicio": 1.28,
+   "fin": 1.68
+  },
+  {
+   "texto": "la",
+   "inicio": 1.68,
+   "fin": 1.76
+  },
+  {
+   "texto": "cena",
+   "inicio": 1.76,
+   "fin": 2.24
+  },
+  {
+   "texto": "Te",
+   "inicio": 2.8,
+   "fin": 2.88
+  },
+  {
+   "texto": "doy",
+   "inicio": 2.88,
+   "fin": 3.12
+  },
+  {
+   "texto": "mi",
+   "inicio": 3.12,
+   "fin": 3.28
+  },
+  {
+   "texto": "regla",
+   "inicio": 3.28,
+   "fin": 3.76
+  },
+  {
+   "texto": "Cada",
+   "inicio": 4.24,
+   "fin": 4.48
+  },
+  {
+   "texto": "mañana",
+   "inicio": 4.48,
+   "fin": 4.88
+  },
+  {
+   "texto": "me",
+   "inicio": 4.88,
+   "fin": 4.96
+  },
+  {
+   "texto": "hacía",
+   "inicio": 4.96,
+   "fin": 5.36
+  },
+  {
+   "texto": "esta",
+   "inicio": 5.36,
+   "fin": 5.6
+  },
+  {
+   "texto": "misma",
+   "inicio": 5.6,
+   "fin": 5.92
+  },
+  {
+   "texto": "advertencia",
+   "inicio": 5.92,
+   "fin": 6.72
+  },
+  {
+   "texto": "hoy",
+   "inicio": 7.2,
+   "fin": 7.44
+  },
+  {
+   "texto": "me",
+   "inicio": 7.44,
+   "fin": 7.6
+  },
+  {
+   "texto": "voy",
+   "inicio": 7.6,
+   "fin": 7.84
+  },
+  {
+   "texto": "a",
+   "inicio": 7.84,
+   "fin": 7.84
+  },
+  {
+   "texto": "cruzar",
+   "inicio": 7.84,
+   "fin": 8.32
+  },
+  {
+   "texto": "con",
+   "inicio": 8.32,
+   "fin": 8.48
+  },
+  {
+   "texto": "un",
+   "inicio": 8.48,
+   "fin": 8.64
+  },
+  {
+   "texto": "entrometido",
+   "inicio": 8.64,
+   "fin": 9.44
+  },
+  {
+   "texto": "con",
+   "inicio": 9.68,
+   "fin": 9.92
+  },
+  {
+   "texto": "un",
+   "inicio": 9.92,
+   "fin": 10.0
+  },
+  {
+   "texto": "ingrato",
+   "inicio": 10.0,
+   "fin": 10.72
+  },
+  {
+   "texto": "con",
+   "inicio": 10.96,
+   "fin": 11.2
+  },
+  {
+   "texto": "alguien",
+   "inicio": 11.2,
+   "fin": 11.52
+  },
+  {
+   "texto": "soberbio",
+   "inicio": 11.52,
+   "fin": 12.24
+  },
+  {
+   "texto": "No",
+   "inicio": 12.72,
+   "fin": 12.88
+  },
+  {
+   "texto": "lo",
+   "inicio": 12.88,
+   "fin": 12.96
+  },
+  {
+   "texto": "decía",
+   "inicio": 12.96,
+   "fin": 13.44
+  },
+  {
+   "texto": "para",
+   "inicio": 13.44,
+   "fin": 13.68
+  },
+  {
+   "texto": "amargarme",
+   "inicio": 13.68,
+   "fin": 14.4
+  },
+  {
+   "texto": "Lo",
+   "inicio": 14.8,
+   "fin": 14.96
+  },
+  {
+   "texto": "decía",
+   "inicio": 14.96,
+   "fin": 15.36
+  },
+  {
+   "texto": "para",
+   "inicio": 15.36,
+   "fin": 15.6
+  },
+  {
+   "texto": "que",
+   "inicio": 15.6,
+   "fin": 15.68
+  },
+  {
+   "texto": "no",
+   "inicio": 15.68,
+   "fin": 15.84
+  },
+  {
+   "texto": "me",
+   "inicio": 15.84,
+   "fin": 16.0
+  },
+  {
+   "texto": "tomaran",
+   "inicio": 16.0,
+   "fin": 16.48
+  },
+  {
+   "texto": "por",
+   "inicio": 16.48,
+   "fin": 16.64
+  },
+  {
+   "texto": "sorpresa",
+   "inicio": 16.64,
+   "fin": 17.28
+  },
+  {
+   "texto": "Tú",
+   "inicio": 17.84,
+   "fin": 18.0
+  },
+  {
+   "texto": "ya",
+   "inicio": 18.0,
+   "fin": 18.08
+  },
+  {
+   "texto": "sabes",
+   "inicio": 18.08,
+   "fin": 18.48
+  },
+  {
+   "texto": "quién",
+   "inicio": 18.48,
+   "fin": 18.72
+  },
+  {
+   "texto": "te",
+   "inicio": 18.72,
+   "fin": 18.8
+  },
+  {
+   "texto": "va",
+   "inicio": 18.8,
+   "fin": 18.96
+  },
+  {
+   "texto": "a",
+   "inicio": 18.96,
+   "fin": 19.04
+  },
+  {
+   "texto": "preguntar",
+   "inicio": 19.04,
+   "fin": 19.6
+  },
+  {
+   "texto": "por",
+   "inicio": 19.6,
+   "fin": 19.76
+  },
+  {
+   "texto": "tu",
+   "inicio": 19.76,
+   "fin": 19.84
+  },
+  {
+   "texto": "sueldo",
+   "inicio": 19.84,
+   "fin": 20.4
+  },
+  {
+   "texto": "por",
+   "inicio": 20.64,
+   "fin": 20.8
+  },
+  {
+   "texto": "tu",
+   "inicio": 20.8,
+   "fin": 20.96
+  },
+  {
+   "texto": "pareja",
+   "inicio": 20.96,
+   "fin": 21.52
+  },
+  {
+   "texto": "o",
+   "inicio": 21.68,
+   "fin": 21.76
+  },
+  {
+   "texto": "por",
+   "inicio": 21.76,
+   "fin": 21.92
+  },
+  {
+   "texto": "tu",
+   "inicio": 21.92,
+   "fin": 22.16
+  },
+  {
+   "texto": "peso",
+   "inicio": 22.16,
+   "fin": 22.64
+  },
+  {
+   "texto": "Decide",
+   "inicio": 22.805,
+   "fin": 23.285
+  },
+  {
+   "texto": "antes",
+   "inicio": 23.285,
+   "fin": 23.685
+  },
+  {
+   "texto": "cómo",
+   "inicio": 23.685,
+   "fin": 24.005
+  },
+  {
+   "texto": "responder",
+   "inicio": 24.005,
+   "fin": 24.645
+  },
+  {
+   "texto": "una",
+   "inicio": 25.125,
+   "fin": 25.285
+  },
+  {
+   "texto": "frase",
+   "inicio": 25.285,
+   "fin": 25.685
+  },
+  {
+   "texto": "corta",
+   "inicio": 25.685,
+   "fin": 26.165
+  },
+  {
+   "texto": "una",
+   "inicio": 26.485,
+   "fin": 26.725
+  },
+  {
+   "texto": "sonrisa",
+   "inicio": 26.725,
+   "fin": 27.285
+  },
+  {
+   "texto": "amable",
+   "inicio": 27.285,
+   "fin": 27.845
+  },
+  {
+   "texto": "y",
+   "inicio": 28.165,
+   "fin": 28.325
+  },
+  {
+   "texto": "a",
+   "inicio": 28.325,
+   "fin": 28.405
+  },
+  {
+   "texto": "otra",
+   "inicio": 28.405,
+   "fin": 28.725
+  },
+  {
+   "texto": "cosa",
+   "inicio": 28.725,
+   "fin": 29.125
+  },
+  {
+   "texto": "Lo",
+   "inicio": 29.845,
+   "fin": 30.005
+  },
+  {
+   "texto": "que",
+   "inicio": 30.005,
+   "fin": 30.165
+  },
+  {
+   "texto": "arruina",
+   "inicio": 30.165,
+   "fin": 30.485
+  },
+  {
+   "texto": "la",
+   "inicio": 30.485,
+   "fin": 30.645
+  },
+  {
+   "texto": "cena",
+   "inicio": 30.645,
+   "fin": 30.965
+  },
+  {
+   "texto": "no",
+   "inicio": 30.965,
+   "fin": 31.285
+  },
+  {
+   "texto": "es",
+   "inicio": 31.285,
+   "fin": 31.365
+  },
+  {
+   "texto": "su",
+   "inicio": 31.365,
+   "fin": 31.525
+  },
+  {
+   "texto": "pregunta",
+   "inicio": 31.525,
+   "fin": 32.165
+  },
+  {
+   "texto": "Es",
+   "inicio": 32.725,
+   "fin": 32.885
+  },
+  {
+   "texto": "que",
+   "inicio": 32.885,
+   "fin": 32.965
+  },
+  {
+   "texto": "esperabas",
+   "inicio": 32.965,
+   "fin": 33.605
+  },
+  {
+   "texto": "que",
+   "inicio": 33.605,
+   "fin": 33.685
+  },
+  {
+   "texto": "fuera",
+   "inicio": 33.685,
+   "fin": 34.085
+  },
+  {
+   "texto": "otra",
+   "inicio": 34.085,
+   "fin": 34.405
+  },
+  {
+   "texto": "persona",
+   "inicio": 34.405,
+   "fin": 34.965
+  },
+  {
+   "texto": "Por",
+   "inicio": 35.685,
+   "fin": 35.845
+  },
+  {
+   "texto": "eso",
+   "inicio": 35.845,
+   "fin": 36.005
+  },
+  {
+   "texto": "me",
+   "inicio": 36.005,
+   "fin": 36.165
+  },
+  {
+   "texto": "repetía",
+   "inicio": 36.165,
+   "fin": 36.805
+  },
+  {
+   "texto": "hoy",
+   "inicio": 37.205,
+   "fin": 37.525
+  },
+  {
+   "texto": "encontraré",
+   "inicio": 37.525,
+   "fin": 38.165
+  },
+  {
+   "texto": "ingratos",
+   "inicio": 38.165,
+   "fin": 38.805
+  },
+  {
+   "texto": "y",
+   "inicio": 38.805,
+   "fin": 38.885
+  },
+  {
+   "texto": "soberbios",
+   "inicio": 38.885,
+   "fin": 39.605
+  },
+  {
+   "texto": "pero",
+   "inicio": 39.925,
+   "fin": 40.085
+  },
+  {
+   "texto": "ninguno",
+   "inicio": 40.085,
+   "fin": 40.645
+  },
+  {
+   "texto": "puede",
+   "inicio": 40.645,
+   "fin": 40.885
+  },
+  {
+   "texto": "volverme",
+   "inicio": 40.885,
+   "fin": 41.445
+  },
+  {
+   "texto": "como",
+   "inicio": 41.445,
+   "fin": 41.765
+  },
+  {
+   "texto": "él",
+   "inicio": 41.765,
+   "fin": 42.085
+  },
+  {
+   "texto": "Tal",
+   "inicio": 42.565,
+   "fin": 42.725
+  },
+  {
+   "texto": "vez",
+   "inicio": 42.725,
+   "fin": 42.885
+  },
+  {
+   "texto": "no",
+   "inicio": 42.885,
+   "fin": 43.045
+  },
+  {
+   "texto": "puedes",
+   "inicio": 43.045,
+   "fin": 43.365
+  },
+  {
+   "texto": "cambiar",
+   "inicio": 43.365,
+   "fin": 43.845
+  },
+  {
+   "texto": "quién",
+   "inicio": 43.845,
+   "fin": 44.085
+  },
+  {
+   "texto": "se",
+   "inicio": 44.085,
+   "fin": 44.245
+  },
+  {
+   "texto": "sienta",
+   "inicio": 44.245,
+   "fin": 44.725
+  },
+  {
+   "texto": "a",
+   "inicio": 44.725,
+   "fin": 44.725
+  },
+  {
+   "texto": "la",
+   "inicio": 44.725,
+   "fin": 44.885
+  },
+  {
+   "texto": "mesa",
+   "inicio": 44.885,
+   "fin": 45.285
+  },
+  {
+   "texto": "pero",
+   "inicio": 45.685,
+   "fin": 45.845
+  },
+  {
+   "texto": "sí",
+   "inicio": 45.845,
+   "fin": 46.165
+  },
+  {
+   "texto": "quién",
+   "inicio": 46.165,
+   "fin": 46.405
+  },
+  {
+   "texto": "eres",
+   "inicio": 46.405,
+   "fin": 46.725
+  },
+  {
+   "texto": "tú",
+   "inicio": 46.725,
+   "fin": 46.965
+  },
+  {
+   "texto": "en",
+   "inicio": 46.965,
+   "fin": 47.125
+  },
+  {
+   "texto": "ella",
+   "inicio": 47.125,
+   "fin": 47.525
+  }
+ ]
+}

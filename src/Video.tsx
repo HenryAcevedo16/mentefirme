@@ -1,8 +1,8 @@
 import {createTikTokStyleCaptions} from '@remotion/captions';
 import {
   AbsoluteFill,
-  Img,
   Audio,
+  Freeze,
   interpolate,
   OffthreadVideo,
   Sequence,
@@ -12,22 +12,20 @@ import {
 import {subtitulos} from './subtitulos';
 
 const FPS = 30;
-// El video dura 22 s y la voz 35: la imagen abre y cierra, y las tomas van algo más lentas.
-// dur = frames en el montaje; sin `vel` es la imagen fija con zoom.
-const TOMAS: {dur: number; desde?: number; vel?: number; zoom?: number[]}[] = [
-  {dur: 134, zoom: [1, 1.1]},
-  {desde: 0, vel: 0.98, dur: 290},
-  {desde: 9.46, vel: 0.80, dur: 207},
-  {desde: 15, vel: 0.99, dur: 213},
-  {dur: 216, zoom: [1.12, 1.38]},
+// Día 1 corto (Epicteto). Cada toma empieza en el frame que sigue a la anterior; `desde` = segundo del clip.
+const TOMAS: {dur: number; desde: number; zoom?: number[]; fijo?: boolean; vel?: number}[] = [
+  {desde: 5, vel: 0.75, dur: 128, zoom: [1, 1.08]}, // gancho: Epicteto de cerca, sin las manos de la multitud
+  {desde: 10, dur: 259}, // cuerpo: el joven y su sombra
+  {desde: 18.45, dur: 120, zoom: [1.15, 1.2]}, // puente
+  {desde: 6, dur: 167, zoom: [1.2, 1.32], fijo: true}, // frase: rostro, imagen fija
+  {desde: 23.9, dur: 211}, // loop y CTA
 ];
 export const TOTAL = TOMAS.reduce((n, t) => n + t.dur, 0);
 
-// Tiempos (segundos) de cada frase en voz-aristoteles-brian2.mp3 (ver subtitulos.ts); se mantienen hasta justo antes de la siguiente.
+// Tiempos (segundos) en semana/dia1-corto.mp3 (ver subtitulos.ts).
 const textos = [
-  {t: 'ARISTÓTELES Y LOS HÁBITOS', desde: 0, hasta: 4.1},
-  {t: '"Somos lo que hacemos repetidamente.', desde: 23.4, hasta: 25.7},
-  {t: 'La excelencia no es un acto, es un hábito." —\u00a0Aristóteles', desde: 25.7, hasta: 28.2},
+  {t: 'CADA SÍ FINGIDO TE QUITA RESPETO', desde: 0, hasta: 4.27},
+  {t: '"Si vives queriendo agradar a otros, has perdido tu rumbo." —\u00a0Epicteto', desde: 19.05, hasta: 22.4},
 ];
 
 const Texto: React.FC<{t: string; dur: number}> = ({t, dur}) => {
@@ -38,7 +36,7 @@ const Texto: React.FC<{t: string; dur: number}> = ({t, dur}) => {
       style={{
         justifyContent: 'flex-end',
         alignItems: 'center',
-        padding: '0 80px 340px',
+        padding: '0 80px 440px',
         opacity,
       }}
     >
@@ -84,7 +82,7 @@ const Subtitulos: React.FC = () => {
       style={{
         justifyContent: 'flex-end',
         alignItems: 'center',
-        padding: '0 80px 340px',
+        padding: '0 80px 440px',
       }}
     >
       <div
@@ -116,27 +114,24 @@ const Subtitulos: React.FC = () => {
   );
 };
 
-const Toma: React.FC<(typeof TOMAS)[number]> = ({desde = 0, vel, dur, zoom = [1, 1]}) => {
+const Toma: React.FC<(typeof TOMAS)[number]> = ({desde, dur, zoom = [1, 1.06], fijo, vel = 1}) => {
   const escala = interpolate(useCurrentFrame(), [0, dur], zoom);
-  const style: React.CSSProperties = {
-    width: '100%',
-    height: '100%',
-    objectFit: 'cover',
-    objectPosition: '50% 50%',
-    transform: `scale(${escala})`,
-    transformOrigin: '50% 30%',
-  };
-  return vel ? (
+  const video = (
     <OffthreadVideo
-      src={staticFile('aristoteles.mp4')}
+      src={staticFile('dia1-epicteto.mp4')}
       muted
-      trimBefore={Math.round(desde * FPS)}
       playbackRate={vel}
-      style={style}
+      trimBefore={Math.round(desde * FPS)}
+      style={{
+        width: '100%',
+        height: '100%',
+        objectFit: 'cover',
+        transform: `scale(${escala})`,
+        transformOrigin: '50% 28%',
+      }}
     />
-  ) : (
-    <Img src={staticFile('aristoteles.jpg')} style={style} />
   );
+  return fijo ? <Freeze frame={0}>{video}</Freeze> : video;
 };
 
 export const Video: React.FC = () => (
@@ -159,6 +154,6 @@ export const Video: React.FC = () => (
       );
     })}
     <Subtitulos />
-    <Audio src={staticFile('voz-aristoteles-brian2.mp3')} />
+    <Audio src={staticFile('semana/dia1-corto.mp3')} />
   </AbsoluteFill>
 );

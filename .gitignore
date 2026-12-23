@@ -2,3 +2,8 @@ node_modules/
 out/
 *.mp4
 ~$*
+
+# Kit de pago: su README pide no compartirlo
+RicksClips_Animation_Skill_V*/
+# Avatares generados: pasan del limite de 100 MB de GitHub; se rehacen con video/herramientas/escena.sh
+*.webm

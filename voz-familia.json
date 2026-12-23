@@ -1,0 +1,635 @@
+{
+ "texto": "¿Por qué le das lo peor de ti a quienes más amas? Con un desconocido mides tus palabras. Sonríes, esperas, das las gracias. Y al llegar a casa, una pregunta sencilla basta para contestar mal. No es que los quieras menos. Es que das por hecho que van a seguir ahí. Entonces les entregas tu cansancio, tu prisa y tu mal humor. Lo mejor de ti se lo llevó la calle. A ellos les tocó lo que sobró. El grito dura unos pocos segundos. Lo que dejas dentro de la otra persona... puede durar años. Por eso me repetía: las consecuencias del enojo duelen mucho más que sus causas. Tal vez la persona que más paciencia merece... es la que hoy te está esperando en casa.",
+ "palabras": [
+  {
+   "texto": "Por",
+   "inicio": 0.08,
+   "fin": 0.32
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.32,
+   "fin": 0.4
+  },
+  {
+   "texto": "le",
+   "inicio": 0.4,
+   "fin": 0.48
+  },
+  {
+   "texto": "das",
+   "inicio": 0.48,
+   "fin": 0.8
+  },
+  {
+   "texto": "lo",
+   "inicio": 0.8,
+   "fin": 0.96
+  },
+  {
+   "texto": "peor",
+   "inicio": 0.96,
+   "fin": 1.28
+  },
+  {
+   "texto": "de",
+   "inicio": 1.28,
+   "fin": 1.36
+  },
+  {
+   "texto": "ti",
+   "inicio": 1.36,
+   "fin": 1.68
+  },
+  {
+   "texto": "a",
+   "inicio": 1.68,
+   "fin": 1.76
+  },
+  {
+   "texto": "quienes",
+   "inicio": 1.76,
+   "fin": 2.16
+  },
+  {
+   "texto": "más",
+   "inicio": 2.16,
+   "fin": 2.4
+  },
+  {
+   "texto": "amas",
+   "inicio": 2.4,
+   "fin": 2.88
+  },
+  {
+   "texto": "Con",
+   "inicio": 3.6,
+   "fin": 3.76
+  },
+  {
+   "texto": "un",
+   "inicio": 3.76,
+   "fin": 3.84
+  },
+  {
+   "texto": "desconocido",
+   "inicio": 3.84,
+   "fin": 4.64
+  },
+  {
+   "texto": "mides",
+   "inicio": 4.64,
+   "fin": 5.04
+  },
+  {
+   "texto": "tus",
+   "inicio": 5.04,
+   "fin": 5.2
+  },
+  {
+   "texto": "palabras",
+   "inicio": 5.2,
+   "fin": 5.92
+  },
+  {
+   "texto": "Sonríes",
+   "inicio": 6.24,
+   "fin": 7.2
+  },
+  {
+   "texto": "esperas",
+   "inicio": 7.36,
+   "fin": 8.08
+  },
+  {
+   "texto": "das",
+   "inicio": 8.32,
+   "fin": 8.64
+  },
+  {
+   "texto": "las",
+   "inicio": 8.64,
+   "fin": 8.8
+  },
+  {
+   "texto": "gracias",
+   "inicio": 8.8,
+   "fin": 9.44
+  },
+  {
+   "texto": "Y",
+   "inicio": 10.08,
+   "fin": 10.16
+  },
+  {
+   "texto": "al",
+   "inicio": 10.16,
+   "fin": 10.32
+  },
+  {
+   "texto": "llegar",
+   "inicio": 10.32,
+   "fin": 10.56
+  },
+  {
+   "texto": "a",
+   "inicio": 10.56,
+   "fin": 10.64
+  },
+  {
+   "texto": "casa",
+   "inicio": 10.64,
+   "fin": 11.2
+  },
+  {
+   "texto": "una",
+   "inicio": 11.44,
+   "fin": 11.68
+  },
+  {
+   "texto": "pregunta",
+   "inicio": 11.68,
+   "fin": 12.16
+  },
+  {
+   "texto": "sencilla",
+   "inicio": 12.16,
+   "fin": 12.8
+  },
+  {
+   "texto": "basta",
+   "inicio": 12.8,
+   "fin": 13.28
+  },
+  {
+   "texto": "para",
+   "inicio": 13.28,
+   "fin": 13.44
+  },
+  {
+   "texto": "contestar",
+   "inicio": 13.44,
+   "fin": 14.0
+  },
+  {
+   "texto": "mal",
+   "inicio": 14.0,
+   "fin": 14.4
+  },
+  {
+   "texto": "No",
+   "inicio": 15.12,
+   "fin": 15.36
+  },
+  {
+   "texto": "es",
+   "inicio": 15.36,
+   "fin": 15.44
+  },
+  {
+   "texto": "que",
+   "inicio": 15.44,
+   "fin": 15.6
+  },
+  {
+   "texto": "los",
+   "inicio": 15.6,
+   "fin": 15.76
+  },
+  {
+   "texto": "quieras",
+   "inicio": 15.76,
+   "fin": 16.08
+  },
+  {
+   "texto": "menos",
+   "inicio": 16.08,
+   "fin": 16.56
+  },
+  {
+   "texto": "Es",
+   "inicio": 17.04,
+   "fin": 17.2
+  },
+  {
+   "texto": "que",
+   "inicio": 17.2,
+   "fin": 17.36
+  },
+  {
+   "texto": "das",
+   "inicio": 17.36,
+   "fin": 17.52
+  },
+  {
+   "texto": "por",
+   "inicio": 17.52,
+   "fin": 17.76
+  },
+  {
+   "texto": "hecho",
+   "inicio": 17.76,
+   "fin": 18.08
+  },
+  {
+   "texto": "que",
+   "inicio": 18.08,
+   "fin": 18.16
+  },
+  {
+   "texto": "van",
+   "inicio": 18.16,
+   "fin": 18.4
+  },
+  {
+   "texto": "a",
+   "inicio": 18.4,
+   "fin": 18.48
+  },
+  {
+   "texto": "seguir",
+   "inicio": 18.48,
+   "fin": 18.88
+  },
+  {
+   "texto": "ahí",
+   "inicio": 18.88,
+   "fin": 19.2
+  },
+  {
+   "texto": "Entonces",
+   "inicio": 19.76,
+   "fin": 20.4
+  },
+  {
+   "texto": "les",
+   "inicio": 20.4,
+   "fin": 20.56
+  },
+  {
+   "texto": "entregas",
+   "inicio": 20.56,
+   "fin": 21.12
+  },
+  {
+   "texto": "tu",
+   "inicio": 21.12,
+   "fin": 21.2
+  },
+  {
+   "texto": "cansancio",
+   "inicio": 21.2,
+   "fin": 22.08
+  },
+  {
+   "texto": "tu",
+   "inicio": 22.24,
+   "fin": 22.4
+  },
+  {
+   "texto": "prisa",
+   "inicio": 22.4,
+   "fin": 23.04
+  },
+  {
+   "texto": "y",
+   "inicio": 23.2,
+   "fin": 23.36
+  },
+  {
+   "texto": "tu",
+   "inicio": 23.36,
+   "fin": 23.52
+  },
+  {
+   "texto": "mal",
+   "inicio": 23.52,
+   "fin": 23.68
+  },
+  {
+   "texto": "humor",
+   "inicio": 23.68,
+   "fin": 24.16
+  },
+  {
+   "texto": "Lo",
+   "inicio": 24.471,
+   "fin": 24.631
+  },
+  {
+   "texto": "mejor",
+   "inicio": 24.631,
+   "fin": 25.031
+  },
+  {
+   "texto": "de",
+   "inicio": 25.031,
+   "fin": 25.111
+  },
+  {
+   "texto": "ti",
+   "inicio": 25.111,
+   "fin": 25.351
+  },
+  {
+   "texto": "se",
+   "inicio": 25.351,
+   "fin": 25.511
+  },
+  {
+   "texto": "lo",
+   "inicio": 25.511,
+   "fin": 25.591
+  },
+  {
+   "texto": "llevó",
+   "inicio": 25.591,
+   "fin": 25.831
+  },
+  {
+   "texto": "la",
+   "inicio": 25.831,
+   "fin": 25.991
+  },
+  {
+   "texto": "calle",
+   "inicio": 25.991,
+   "fin": 26.471
+  },
+  {
+   "texto": "A",
+   "inicio": 27.031,
+   "fin": 27.191
+  },
+  {
+   "texto": "ellos",
+   "inicio": 27.191,
+   "fin": 27.511
+  },
+  {
+   "texto": "les",
+   "inicio": 27.511,
+   "fin": 27.751
+  },
+  {
+   "texto": "tocó",
+   "inicio": 27.751,
+   "fin": 27.991
+  },
+  {
+   "texto": "lo",
+   "inicio": 27.991,
+   "fin": 28.151
+  },
+  {
+   "texto": "que",
+   "inicio": 28.151,
+   "fin": 28.231
+  },
+  {
+   "texto": "sobró",
+   "inicio": 28.231,
+   "fin": 28.711
+  },
+  {
+   "texto": "El",
+   "inicio": 29.351,
+   "fin": 29.511
+  },
+  {
+   "texto": "grito",
+   "inicio": 29.511,
+   "fin": 29.911
+  },
+  {
+   "texto": "dura",
+   "inicio": 29.911,
+   "fin": 30.151
+  },
+  {
+   "texto": "unos",
+   "inicio": 30.151,
+   "fin": 30.471
+  },
+  {
+   "texto": "pocos",
+   "inicio": 30.471,
+   "fin": 30.871
+  },
+  {
+   "texto": "segundos",
+   "inicio": 30.871,
+   "fin": 31.511
+  },
+  {
+   "texto": "Lo",
+   "inicio": 31.991,
+   "fin": 32.151
+  },
+  {
+   "texto": "que",
+   "inicio": 32.151,
+   "fin": 32.311
+  },
+  {
+   "texto": "dejas",
+   "inicio": 32.311,
+   "fin": 32.631
+  },
+  {
+   "texto": "dentro",
+   "inicio": 32.631,
+   "fin": 33.031
+  },
+  {
+   "texto": "de",
+   "inicio": 33.031,
+   "fin": 33.111
+  },
+  {
+   "texto": "la",
+   "inicio": 33.111,
+   "fin": 33.271
+  },
+  {
+   "texto": "otra",
+   "inicio": 33.271,
+   "fin": 33.511
+  },
+  {
+   "texto": "persona",
+   "inicio": 33.511,
+   "fin": 34.151
+  },
+  {
+   "texto": "puede",
+   "inicio": 34.471,
+   "fin": 34.791
+  },
+  {
+   "texto": "durar",
+   "inicio": 34.791,
+   "fin": 35.111
+  },
+  {
+   "texto": "años",
+   "inicio": 35.111,
+   "fin": 35.671
+  },
+  {
+   "texto": "Por",
+   "inicio": 36.311,
+   "fin": 36.471
+  },
+  {
+   "texto": "eso",
+   "inicio": 36.471,
+   "fin": 36.631
+  },
+  {
+   "texto": "me",
+   "inicio": 36.631,
+   "fin": 36.791
+  },
+  {
+   "texto": "repetía",
+   "inicio": 36.791,
+   "fin": 37.431
+  },
+  {
+   "texto": "las",
+   "inicio": 37.911,
+   "fin": 38.071
+  },
+  {
+   "texto": "consecuencias",
+   "inicio": 38.071,
+   "fin": 38.871
+  },
+  {
+   "texto": "del",
+   "inicio": 38.871,
+   "fin": 39.031
+  },
+  {
+   "texto": "enojo",
+   "inicio": 39.031,
+   "fin": 39.431
+  },
+  {
+   "texto": "duelen",
+   "inicio": 39.431,
+   "fin": 39.751
+  },
+  {
+   "texto": "mucho",
+   "inicio": 39.751,
+   "fin": 40.231
+  },
+  {
+   "texto": "más",
+   "inicio": 40.231,
+   "fin": 40.551
+  },
+  {
+   "texto": "que",
+   "inicio": 40.551,
+   "fin": 40.631
+  },
+  {
+   "texto": "sus",
+   "inicio": 40.631,
+   "fin": 40.871
+  },
+  {
+   "texto": "causas",
+   "inicio": 40.871,
+   "fin": 41.431
+  },
+  {
+   "texto": "Tal",
+   "inicio": 42.151,
+   "fin": 42.311
+  },
+  {
+   "texto": "vez",
+   "inicio": 42.311,
+   "fin": 42.551
+  },
+  {
+   "texto": "la",
+   "inicio": 42.551,
+   "fin": 42.631
+  },
+  {
+   "texto": "persona",
+   "inicio": 42.631,
+   "fin": 43.111
+  },
+  {
+   "texto": "que",
+   "inicio": 43.111,
+   "fin": 43.271
+  },
+  {
+   "texto": "más",
+   "inicio": 43.271,
+   "fin": 43.511
+  },
+  {
+   "texto": "paciencia",
+   "inicio": 43.511,
+   "fin": 44.071
+  },
+  {
+   "texto": "merece",
+   "inicio": 44.071,
+   "fin": 44.631
+  },
+  {
+   "texto": "es",
+   "inicio": 45.031,
+   "fin": 45.191
+  },
+  {
+   "texto": "la",
+   "inicio": 45.191,
+   "fin": 45.351
+  },
+  {
+   "texto": "que",
+   "inicio": 45.351,
+   "fin": 45.511
+  },
+  {
+   "texto": "hoy",
+   "inicio": 45.511,
+   "fin": 45.671
+  },
+  {
+   "texto": "te",
+   "inicio": 45.671,
+   "fin": 45.831
+  },
+  {
+   "texto": "está",
+   "inicio": 45.831,
+   "fin": 46.071
+  },
+  {
+   "texto": "esperando",
+   "inicio": 46.071,
+   "fin": 46.631
+  },
+  {
+   "texto": "en",
+   "inicio": 46.631,
+   "fin": 46.711
+  },
+  {
+   "texto": "casa",
+   "inicio": 46.711,
+   "fin": 47.191
+  }
+ ]
+}
