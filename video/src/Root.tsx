@@ -4,6 +4,11 @@ import vozFamilia from '../../voz-familia.json';
 import vozNochebuena from '../../voz-nochebuena.json';
 import vozTiempo from '../../voz-tiempo.json';
 import {duracion, Escena} from './Escena';
+import {Levantarse, TOTAL_LEVANTARSE} from './Levantarse';
+import {Callar, TOTAL_CALLAR} from './Callar';
+import {Caligula, TOTAL_CALIGULA} from './Caligula';
+import {Herodes, TOTAL_HERODES} from './Herodes';
+import {Zenon, TOTAL_ZENON} from './Zenon';
 import familia from './familia.json';
 import nochebuena from './nochebuena.json';
 import tiempo from './tiempo.json';
@@ -48,5 +53,10 @@ export const Root: React.FC = () => (
     {Object.entries(ESCENAS).map(([id, props]) => (
       <Composition key={id} id={id} component={Escena} defaultProps={props} width={1080} height={1920} fps={30} durationInFrames={duracion(props)} />
     ))}
+    <Composition id="Levantarse" component={Levantarse} width={1080} height={1920} fps={24} durationInFrames={TOTAL_LEVANTARSE} />
+    <Composition id="Callar" component={Callar} width={1080} height={1920} fps={24} durationInFrames={TOTAL_CALLAR} />
+    <Composition id="Caligula" component={Caligula} width={1080} height={1920} fps={24} durationInFrames={TOTAL_CALIGULA} />
+    <Composition id="Herodes" component={Herodes} width={1080} height={1920} fps={24} durationInFrames={TOTAL_HERODES} />
+    <Composition id="Zenon" component={Zenon} width={1080} height={1920} fps={24} durationInFrames={TOTAL_ZENON} />
   </>
 );

@@ -13,7 +13,7 @@ import {
   useVideoConfig,
 } from 'remotion';
 
-const {fontFamily} = loadFont('normal', {weights: ['700'], subsets: ['latin']});
+export const {fontFamily} = loadFont('normal', {weights: ['700'], subsets: ['latin']});
 
 const AMBIENTES = {
   estudio: {imagen: 'fondo-estudio.jpg', encuadre: 'translate(-190px, -576px) scale(1.3)', llama: {x: 189, y: 910}, sombra: false},
@@ -46,7 +46,7 @@ const subtitular = ({voz, bloques}: Props) => {
   if (a !== voz.palabras.length) throw new Error(`el guion tiene ${a} palabras y la voz ${voz.palabras.length}`);
   return subtitulos;
 };
-const fijo = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+export const fijo = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
 const useZoom = (hasta: number) => {
   const {durationInFrames} = useVideoConfig();
@@ -145,7 +145,8 @@ const Vineta: React.FC = () => (
   <AbsoluteFill style={{background: 'radial-gradient(ellipse 78% 70% at 50% 47%, transparent 58%, rgba(4,5,14,0.55) 130%)'}} />
 );
 
-const Subtitulos: React.FC<{lista: ReturnType<typeof subtitular>}> = ({lista}) => {
+type Subtitulo = {texto: string; desde: number; hasta: number};
+export const Subtitulos: React.FC<{lista: Subtitulo[]; top?: number; tamano?: number}> = ({lista, top = 1250, tamano = 96}) => {
   const frame = useCurrentFrame();
   const actual = lista.find((s) => frame >= s.desde && frame < s.hasta);
   if (!actual) return null;
@@ -154,7 +155,7 @@ const Subtitulos: React.FC<{lista: ReturnType<typeof subtitular>}> = ({lista}) =
     <div
       style={{
         position: 'absolute',
-        top: 1250,
+        top,
         left: 90,
         width: 900,
         height: 300,
@@ -167,7 +168,7 @@ const Subtitulos: React.FC<{lista: ReturnType<typeof subtitular>}> = ({lista}) =
         style={{
           fontFamily,
           fontWeight: 700,
-          fontSize: 96,
+          fontSize: tamano,
           lineHeight: 1.18,
           color: 'white',
           textAlign: 'center',
